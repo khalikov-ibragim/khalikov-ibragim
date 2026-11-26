@@ -1,36 +1,68 @@
 # Hi, I'm Ibragim 👋
 
-System Administrator transitioning into DevOps. I build and automate self-hosted infrastructure: from containerization and CI/CD to Kubernetes deployments and observability.
+Linux System Administrator transitioning into DevOps. I build and automate self-hosted infrastructure: CI/CD, containers, Kubernetes, Ansible, and Bash.
 
-## 🛠️ Tech Stack
+## 📬 Contact
 
-- **Containers & Orchestration:** Docker, Podman, Docker Compose, Kubernetes (k3s), Helm
-- **CI/CD:** GitHub Actions (linting, tests, build, push, deploy), self-hosted runners, kubeconform
-- **Infrastructure as Code / Automation:** Ansible, Bash, systemd
+- Telegram: `@Gerund1243`
+- Email: `ibrashka155@mail.ru`
+- GitHub: [khalikov-ibragim](https://github.com/khalikov-ibragim)
+- Location: Saint Petersburg; open to remote work and relocation
+
+---
+
+## 🧰 Tech Stack
+
+- **Linux:** RedOS, Debian, Rocky — systemd, LVM, permissions, package management, CLI
+- **Containers & Orchestration:** Docker, Docker Compose, Podman, Kubernetes (k3s), Helm
+- **CI/CD:** GitHub Actions, self-hosted runners, linting (yamllint, shellcheck, hadolint), `helm lint`, kubeconform, image build/push, deploy
+- **Automation / IaC:** Ansible (playbooks/roles), Bash, systemd
 - **Monitoring:** Prometheus, Grafana, Alertmanager, node-exporter, Blackbox Exporter
 - **Backend:** Node.js (Express), Python (FastAPI)
 - **Databases & Storage:** PostgreSQL, Redis, MinIO (S3)
-- **Networking:** Nginx, Traefik (k3s), Cloudflare Tunnel, TLS/PKI, DNS
-- **OS:** Linux (RedOS, Rocky Linux, Debian/Ubuntu)
+- **Networking:** Nginx, Traefik (k3s), Cloudflare Tunnel, TLS/PKI, DNS, TCP/IP, iptables, tcpdump
+- **Windows:** Active Directory, GPO, Kaspersky Endpoint Security
+
+---
+
+## 📦 Projects
+
+All projects use a similar pipeline workflow:
+`push → lint → build → tests → publish to Docker Hub → deploy`.
+
+| Project | Description | Status |
+|--------|----------|--------|
+| [site_the_sales](https://github.com/khalikov-ibragim/site_the_sales) | E-commerce store: FastAPI, PostgreSQL, nginx, JWT; k3s deploy and DB migrations via Job | ![CI](https://github.com/khalikov-ibragim/site_the_sales/actions/workflows/ci.yml/badge.svg) |
+| [wordbook](https://github.com/khalikov-ibragim/wordbook) | EN↔RU PWA dictionary with offline mode, LibreTranslate, Helm chart, k3s CI/CD deploy | ![CI](https://github.com/khalikov-ibragim/wordbook/actions/workflows/ci.yml/badge.svg) |
+| [chat-messenger](https://github.com/khalikov-ibragim/chat-messenger) | Real-time chat: Socket.IO, Redis, PostgreSQL, horizontal scaling, k3s deploy | ![CI](https://github.com/khalikov-ibragim/chat-messenger/actions/workflows/ci.yml/badge.svg) |
+| [file-gallery](https://github.com/khalikov-ibragim/file-gallery) | File storage/gallery: MinIO (S3), PostgreSQL, Helm chart, k3s CI/CD deploy | ![CI](https://github.com/khalikov-ibragim/file-gallery/actions/workflows/ci.yml/badge.svg) |
+
+**Integration tests** are written in Python (`requests`) and cover not only health checks, but also business logic: CRUD, search, registration, duplicate handling, WebSocket message delivery, and file upload/deletion.
+
+**Server automation** via Ansible: inventory → package installation → container startup → health check verification with the `uri` module. Playbooks are idempotent and tested on a RedOS virtual machine.
+
+---
 
 ## 🚀 What I do
 
-- **Kubernetes:** Deploy and manage apps in k3s with Deployments, Services, Ingress, PVCs, ConfigMaps/Secrets, probes, HPA, and Helm charts
-- **CI/CD:** End-to-end pipelines with linting (hadolint, yamllint, shellcheck), Helm validation (`helm lint`, `kubeconform`), healthchecks, integration tests, image tagging by SHA, and automated deploy to k3s
-- **Automation:** Ansible roles/playbooks for cluster setup, node bootstrapping, and monitoring
-- **Observability:** Full monitoring stack with alerts to Telegram
+- **Kubernetes:** Deploy and manage apps in k3s with Deployments, Services, PVCs, ConfigMaps/Secrets, probes, HPA, and Helm charts
+- **CI/CD:** End-to-end pipelines with linting, Helm validation, healthchecks, integration tests, image tagging by SHA, and automated deploy
+- **Automation:** Ansible roles/playbooks for setup, bootstrapping, and monitoring
+- **Observability:** Prometheus/Grafana/Alertmanager stack with Telegram alerts
 - **Reliability:** Idempotent DB migrations via Kubernetes Jobs, readiness/liveness probes, rolling updates
 
-## 📌 Featured Projects
+---
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [site-the-sales](https://github.com/khalikov-ibragim/site-the-sales) | E-commerce store, migrated to k3s with GitHub Actions CI/CD and DB migrations via Job | FastAPI, PostgreSQL, Nginx, Kubernetes, GitHub Actions |
-| [chat-messenger](https://github.com/khalikov-ibragim/chat-messenger) | Real-time chat with horizontal scaling via Redis pub/sub, deployed to k3s | Node.js, Socket.IO, Redis, PostgreSQL, Kubernetes |
-| [wordbook](https://github.com/khalikov-ibragim/wordbook) | PWA EN↔RU dictionary with offline support, Helm chart and k3s CI/CD deploy | Node.js, PostgreSQL, LibreTranslate, Docker Compose, Helm, Kubernetes |
-| [file-gallery](https://github.com/khalikov-ibragim/file-gallery) | S3-based file gallery with Helm chart and k3s CI/CD deploy | Node.js, MinIO, PostgreSQL, Docker Compose, Helm, Kubernetes |
-| [My-Devops-Practice](https://github.com/khalikov-ibragim/My-Devops-Practice) | Infra automation: Ansible, monitoring (Prometheus/Grafana), scripts | Ansible, Docker/Podman, Prometheus, Grafana |
+## 🧭 Current Focus
 
-## 📫 Contact
+- Strengthening Helm/k3s deployment practice in pet and commercial projects
+- Improving CI/CD reliability and deployment patterns
+- Ansible roles and infrastructure automation
+- Monitoring with Prometheus and Grafana
 
-- GitHub: [khalikov-ibragim](https://github.com/khalikov-ibragim)
+---
+
+## 🔐 Information Security Reports
+
+- [Security-Reports](https://github.com/khalikov-ibragim/Security-Reports) — OWASP Juice Shop: SQL injection (union-based, authentication bypass), XSS, HTTP header analysis
+- [Security-Scripts](https://github.com/khalikov-ibragim/Security-Scripts) — network scanners, brute-force, header validation
