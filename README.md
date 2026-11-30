@@ -2,11 +2,14 @@
 
 Linux System Administrator transitioning into DevOps. I build and automate self-hosted infrastructure: CI/CD, containers, Kubernetes, Ansible, and Bash.
 
+[Русская версия](./README.ru.md)
+
+**Commercial DevOps task (October 2026):** built a k3s Job that verifies TLS trust inside a container with a custom CA bundle, published the image and read the result via `kubectl logs`. Details available on request — internal infrastructure is not disclosed here.
+
 ## 📬 Contact
 
 - Telegram: `@Gerund1243`
-- Email: `ibrashka155@mail.ru`
-- GitHub: [khalikov-ibragim](https://github.com/khalikov-ibragim)
+- GitHub: [khalikov-ibragim](https://github.com/khalikov-ibragim) — issues or direct messages
 - Location: Saint Petersburg; open to remote work and relocation
 
 ---
@@ -55,7 +58,7 @@ All projects use a similar pipeline workflow:
 
 ## 🧭 Current Focus
 
-- Strengthening Helm/k3s deployment practice in pet and commercial projects
+- Strengthening Helm/k3s deployment practice in pet projects and commercial tasks
 - Improving CI/CD reliability and deployment patterns
 - Ansible roles and infrastructure automation
 - Monitoring with Prometheus and Grafana
@@ -64,5 +67,5 @@ All projects use a similar pipeline workflow:
 
 ## 🔐 Information Security Reports
 
-- [Security-Reports](https://github.com/khalikov-ibragim/Security-Reports) — OWASP Juice Shop: SQL injection (union-based, authentication bypass), XSS, HTTP header analysis
-- [Security-Scripts](https://github.com/khalikov-ibragim/Security-Scripts) — network scanners, brute-force, header validation
+- [Security-Reports](https://github.com/khalikov-ibragim/Security-Reports) — OWASP Juice Shop: SQL injection (authentication bypass, union-based data extraction)
+- [Security-Scripts](https://github.com/khalikov-ibragim/Security-Scripts) — PowerShell network host scanner and web path scanner
